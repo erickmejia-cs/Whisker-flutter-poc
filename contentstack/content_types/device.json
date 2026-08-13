@@ -1,0 +1,43 @@
+{
+  "content_type": {
+    "title": "Device",
+    "uid": "device",
+    "description": "Whisker device catalog item shown on the Devices tab (e.g. Litter-Robot, Feeder-Robot).",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": { "_default": true, "version": 3 }
+      },
+      {
+        "display_name": "Icon",
+        "uid": "icon",
+        "data_type": "file",
+        "mandatory": true,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "Square icon shown in the Devices list" }
+      },
+      {
+        "display_name": "Sort Order",
+        "uid": "sort_order",
+        "data_type": "number",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "Lower numbers appear first in the list" }
+      }
+    ],
+    "options": {
+      "is_page": false,
+      "singleton": false,
+      "title": "title",
+      "sub_title": [],
+      "url_pattern": "/:title",
+      "url_prefix": "/"
+    }
+  }
+}

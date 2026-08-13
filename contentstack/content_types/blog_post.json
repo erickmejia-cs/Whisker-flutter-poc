@@ -1,0 +1,61 @@
+{
+  "content_type": {
+    "title": "Blog Post",
+    "uid": "blog_post",
+    "description": "Editorial blog card featured on the Home screen.",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": { "_default": true, "version": 3 }
+      },
+      {
+        "display_name": "Featured Image",
+        "uid": "featured_image",
+        "data_type": "file",
+        "mandatory": true,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "" }
+      },
+      {
+        "display_name": "Summary",
+        "uid": "summary",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "", "multiline": true }
+      },
+      {
+        "display_name": "CTA Label",
+        "uid": "cta_label",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "", "default_value": "Learn more" }
+      },
+      {
+        "display_name": "External URL",
+        "uid": "external_url",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "Where the CTA links to" }
+      }
+    ],
+    "options": {
+      "is_page": false,
+      "singleton": false,
+      "title": "title",
+      "sub_title": [],
+      "url_pattern": "/:title",
+      "url_prefix": "/"
+    }
+  }
+}

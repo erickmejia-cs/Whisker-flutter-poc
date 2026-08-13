@@ -7,6 +7,15 @@
 .buildlog/
 .history
 
+# Environment / secrets (Contentstack Delivery credentials)
+.env
+
+# IntelliJ/Android Studio related
+*.iml
+*.ipr
+*.iws
+.idea/
+
 
 
 # Flutter repo-specific

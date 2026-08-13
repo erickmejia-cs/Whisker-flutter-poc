@@ -1,0 +1,113 @@
+{
+  "content_type": {
+    "title": "Pet Profile",
+    "uid": "pet_profile",
+    "description": "A pet profile shown on the Pets tab (demo/seed data for this proof of concept).",
+    "schema": [
+      {
+        "display_name": "Title",
+        "uid": "title",
+        "data_type": "text",
+        "mandatory": true,
+        "unique": true,
+        "field_metadata": { "_default": true, "version": 3, "description": "Pet's name" }
+      },
+      {
+        "display_name": "Photo",
+        "uid": "photo",
+        "data_type": "file",
+        "mandatory": true,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "Pet's profile photo" }
+      },
+      {
+        "display_name": "Breed",
+        "uid": "breed",
+        "data_type": "text",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "field_metadata": { "description": "" }
+      },
+      {
+        "display_name": "Environment",
+        "uid": "environment",
+        "data_type": "text",
+        "display_type": "dropdown",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "enum": {
+          "advanced": false,
+          "choices": [
+            { "value": "Indoor" },
+            { "value": "Outdoor" },
+            { "value": "Indoor/Outdoor" }
+          ]
+        },
+        "field_metadata": { "description": "" }
+      },
+      {
+        "display_name": "Sex",
+        "uid": "sex",
+        "data_type": "text",
+        "display_type": "dropdown",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "enum": {
+          "advanced": false,
+          "choices": [
+            { "value": "Male" },
+            { "value": "Female" }
+          ]
+        },
+        "field_metadata": { "description": "" }
+      },
+      {
+        "display_name": "Age (years)",
+        "uid": "age_years",
+        "data_type": "number",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false
+      },
+      {
+        "display_name": "Zodiac Sign",
+        "uid": "zodiac_sign",
+        "data_type": "text",
+        "display_type": "dropdown",
+        "mandatory": false,
+        "multiple": false,
+        "unique": false,
+        "enum": {
+          "advanced": false,
+          "choices": [
+            { "value": "Aries" },
+            { "value": "Taurus" },
+            { "value": "Gemini" },
+            { "value": "Cancer" },
+            { "value": "Leo" },
+            { "value": "Virgo" },
+            { "value": "Libra" },
+            { "value": "Scorpio" },
+            { "value": "Sagittarius" },
+            { "value": "Capricorn" },
+            { "value": "Aquarius" },
+            { "value": "Pisces" }
+          ]
+        },
+        "field_metadata": { "description": "" }
+      }
+    ],
+    "options": {
+      "is_page": false,
+      "singleton": false,
+      "title": "title",
+      "sub_title": [],
+      "url_pattern": "/:title",
+      "url_prefix": "/"
+    }
+  }
+}
